@@ -1,0 +1,8 @@
+{
+  "name": "NEXUS STUDY",
+  "description": "Academic intelligence and 3D knowledge management platform for syllabus mapping, spaced repetition, study planning, and focus tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
